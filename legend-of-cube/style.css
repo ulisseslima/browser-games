@@ -1,0 +1,45 @@
+:root {
+  --bg-color: #111;
+  --game-width: 800px;
+  --game-height: 600px;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: #eee;
+  font-family: 'Courier New', Courier, monospace;
+  justify-content: center;
+}
+
+#game-container {
+  position: relative;
+  width: var(--game-width);
+  height: var(--game-height);
+  background-color: #000;
+  box-shadow: 0 0 20px rgba(0,0,0,0.5);
+  border: 4px solid #444;
+  overflow: hidden;
+}
+
+#game-view {
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+  background-color: #1a1a1a;
+}
+
+#ui-overlay {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  pointer-events: none;
+  z-index: 10;
+  background: rgba(0, 0, 0, 0.7);
+  padding: 5px 10px;
+  border: 1px solid #666;
+}
