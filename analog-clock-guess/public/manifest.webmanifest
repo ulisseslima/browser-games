@@ -1,0 +1,13 @@
+{
+  "name": "Clock Guess",
+  "short_name": "Clock Guess",
+  "description": "Read the analog clock, type the time.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1018",
+  "theme_color": "#0d1018",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

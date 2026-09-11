@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-ssr
+*.local
+
+# Capacitor / Android
+android/
+.gradle/
+local.properties
